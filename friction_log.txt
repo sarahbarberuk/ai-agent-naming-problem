@@ -1,0 +1,14 @@
+
+As you go about developing and deploying the projects, keep a log of :
+
+- Technical issues
+- Things that didn't work
+- Developer experience issues or "papercuts"
+- Where the docs were missing or inaccurate as you were trying to deploy something
+- Where a CLI command didn't work
+- Where a product doesn't support automation when you want to automate the deployment
+
+Friction log
+-----------------------
+
+pydantic-ai took ages to install (contains many integrations we dont need) so use pydantic-ai-slim

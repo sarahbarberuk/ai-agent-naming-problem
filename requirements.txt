@@ -1,0 +1,3 @@
+vllm
+pydantic
+pydantic-ai-slim
